@@ -8,4 +8,4 @@ WORKDIR /app
 COPY . .
 
 # 4. Execute Employee Management application
-CMD ["python", "basic_class_02.py"]
+CMD ["python", "encapsulation.py"]
